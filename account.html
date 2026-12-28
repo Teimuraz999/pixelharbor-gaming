@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login & Register | PixelHarbor</title>
+  <meta name="description" content="Sign in or register a PixelHarbor player account with validated credentials." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>PixelHarbor</a>
+      <input type="checkbox" id="nav-toggle" />
+      <label class="nav-toggle-label" for="nav-toggle">Menu</label>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="about.html">About Us</a>
+        <a href="team.html">Team</a>
+        <a href="careers.html">Careers</a>
+        <a href="account.html" class="nav-cta" aria-current="page">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="auth-box">
+      <input class="tab-radio" type="radio" name="auth-tab" id="tab-login" checked />
+      <input class="tab-radio" type="radio" name="auth-tab" id="tab-register" />
+
+      <div class="tab-bar">
+        <label for="tab-login">Login</label>
+        <label for="tab-register">Register</label>
+      </div>
+
+      <form class="form-panel panel-login" action="#" method="post">
+        <h1>Welcome back</h1>
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input id="login-email" type="email" required placeholder="player@example.com" />
+        </div>
+        <div class="field">
+          <label for="login-pass">Password</label>
+          <input id="login-pass" type="password" required minlength="8" placeholder="••••••••" />
+          <div class="hint">Minimum 8 characters.</div>
+        </div>
+        <button class="btn btn-primary" type="submit">Sign In</button>
+      </form>
+
+      <form class="form-panel panel-register" action="#" method="post">
+        <h1>Create PixelHarbor ID</h1>
+        <div class="field">
+          <label for="reg-handle">Gamer Tag</label>
+          <input id="reg-handle" type="text" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+" placeholder="harbor_runner" />
+          <div class="hint">3–20 letters, numbers, or underscores.</div>
+        </div>
+        <div class="field">
+          <label for="reg-email">Email</label>
+          <input id="reg-email" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label for="reg-pass">Password</label>
+          <input id="reg-pass" type="password" required minlength="8" pattern="(?=.*[A-Za-z])(?=.*\d).{8,}" placeholder="At least 8 chars + 1 number" />
+        </div>
+        <button class="btn btn-primary" type="submit">Register Account</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 PixelHarbor Interactive.</span>
+      <a href="index.html">Back to Home</a>
+    </div>
+  </footer>
+</body>
+</html>
